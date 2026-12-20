@@ -4,7 +4,7 @@ metadata:
   name: cluster-dashboard
   namespace: cluster-dashboard
 spec:
-  replicas: 2
+  replicas: 3
   selector:
     matchLabels:
       app: cluster-dashboard
