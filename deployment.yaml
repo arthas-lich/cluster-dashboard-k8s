@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: cluster-dashboard
-          image: gglplmblgm/cluster-dashboard:1.0.0
+          image: gglplmblgm/cluster-dashboard:2.0.0
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
